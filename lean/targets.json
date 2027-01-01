@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a4c968d25c9614cb7e5e791d3107cbcb6bc2a019d8eb518053a647893fef5214",
-      "source": {
-        "revision": "55a597da20492fcfd65d32f10b0b6e2de9650acb",
-        "path": "README.md",
-        "sha256": "15d16b2e3987e2f4e858b69c4f107fa3a19d4b77f1bd065a24870cf6029d53c7",
-        "authors": [
-          "Margit Voigt"
-        ],
-        "locator": "Open Problem Garden 46940, first discussion paragraph, sharpness for lists",
-        "prior_credit": "The Garden lists the paper of Margit Voigt. Postle, Smith-Roberge and Vicenzo explain her counterexample on page one."
-      },
       "reading": {
         "en": {
           "statement": "There is a finite simple planar graph with a list of four distinct colors at each vertex for which no proper vertex coloring can be chosen from the lists.",
@@ -35,7 +23,43 @@
           "title": "每个顶点有四种可选颜色仍可能无法给平面图着色",
           "value": "这说明 Thomassen 定理中的列表大小不能降至四。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty graph and isolated vertices alone cannot witness failure. The statement makes no claim about the order of the example.",
+        "correspondence": {
+          "conclusion": "The list size in Thomassen’s theorem cannot be reduced to four.",
+          "correspondence": "Arcs are indexed by ordered pairs. Either direction gives a drawing of each undirected edge, and the intersection condition applies to distinct undirected edges. Only finitely many colors occur in lists on a finite graph, so natural numbers suffice as labels. Exact list size gives the same condition as a lower bound on size by restricting larger lists. This target only requires properness. Negating the entire coloring property records a counterexample.",
+          "definitions": "Graphs are finite, undirected and simple. A planar drawing has distinct vertex points and simple edge arcs whose interiors meet no vertex or other edge. Adjacent vertices must receive different colors. Lists are sets of distinct colors. Different vertices may have different lists.",
+          "hypotheses": "A finite simple planar graph witnessing failure of the universal coloring property.",
+          "reviewer": "site-review-63Q2rikpqKQ-rCjVsRp-H4gW79obAN9bL5AmmO3wCTM",
+          "scope": "The empty graph and isolated vertices alone cannot witness failure. The statement makes no claim about the order of the example.",
+          "source_statement": "There is a finite simple planar graph with a list of four distinct colors at each vertex for which no proper vertex coloring can be chosen from the lists."
+        },
+        "dependencies": "SimpleGraph, finite vertex types, continuous injective arcs in the real plane, and natural number color labels.",
+        "domains": "A finite simple planar graph witnessing failure of the universal coloring property.",
+        "evidence": {
+          "audit_sha256": "9e19aed2f4ad2df4ea95cdf0d4c7d631fa6f534de25ff3f03ebaf57a475d2efd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b04a539bcb606d719e2268207b0272fec26e20159edffca411a6e2b8be5375f2"
+        },
+        "nonvacuity": "The planar example is documented in the cited construction and identified in the cited survey passage.",
+        "preparer": "site-publication-55a597da20492fcfd65d32f10b0b6e2de9650acb",
+        "reviewer": "site-review-63Q2rikpqKQ-rCjVsRp-H4gW79obAN9bL5AmmO3wCTM",
+        "source_sha256": "15d16b2e3987e2f4e858b69c4f107fa3a19d4b77f1bd065a24870cf6029d53c7",
+        "target_digest": "a4c968d25c9614cb7e5e791d3107cbcb6bc2a019d8eb518053a647893fef5214"
+      },
+      "source": {
+        "authors": [
+          "Margit Voigt"
+        ],
+        "locator": "Open Problem Garden 46940, first discussion paragraph, sharpness for lists",
+        "path": "README.md",
+        "prior_credit": "The Garden lists the paper of Margit Voigt. Postle, Smith-Roberge and Vicenzo explain her counterexample on page one.",
+        "revision": "55a597da20492fcfd65d32f10b0b6e2de9650acb",
+        "sha256": "15d16b2e3987e2f4e858b69c4f107fa3a19d4b77f1bd065a24870cf6029d53c7"
+      },
+      "state": "ready",
+      "target_digest": "a4c968d25c9614cb7e5e791d3107cbcb6bc2a019d8eb518053a647893fef5214"
     }
   }
 }
