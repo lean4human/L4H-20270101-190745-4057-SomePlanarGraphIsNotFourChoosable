@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-190745-4057-SomePlanarGraphIsNotFourChoosable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a4c968d25c9614cb7e5e791d3107cbcb6bc2a019d8eb518053a647893fef5214",
+      "source": {
+        "revision": "55a597da20492fcfd65d32f10b0b6e2de9650acb",
+        "path": "README.md",
+        "sha256": "15d16b2e3987e2f4e858b69c4f107fa3a19d4b77f1bd065a24870cf6029d53c7",
+        "authors": [
+          "Margit Voigt"
+        ],
+        "locator": "Open Problem Garden 46940, first discussion paragraph, sharpness for lists",
+        "prior_credit": "The Garden lists the paper of Margit Voigt. Postle, Smith-Roberge and Vicenzo explain her counterexample on page one."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a finite simple planar graph with a list of four distinct colors at each vertex for which no proper vertex coloring can be chosen from the lists.",
+          "title": "Four colors per list can fail on a planar graph",
+          "value": "The list size in Thomassen’s theorem cannot be reduced to four."
+        },
+        "zh": {
+          "statement": "存在一张有限简单平面图和一组列表，每个顶点对应四种不同的可选颜色，无法从各自的列表中选出使相邻顶点颜色不同的着色。",
+          "title": "每个顶点有四种可选颜色仍可能无法给平面图着色",
+          "value": "这说明 Thomassen 定理中的列表大小不能降至四。"
+        }
+      }
+    }
+  }
 }
