@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Shared endpoints remain allowed because the disjointness conditions are tested on open interiors.",
+      "clause": "plane",
+      "conclusion": "This drawing gives a plane embedding whose edges meet only at shared endpoints.",
+      "definitions": "Distinct vertex positions and continuous injective arcs specify a planar drawing with the displayed endpoints.",
+      "dependencies": "Each undirected edge can use either of its supplied oriented arcs when checking the drawing.",
+      "hypotheses": "Each edge interior misses all vertices and distinct unordered edges have disjoint interiors.",
+      "nonvacuity": "A four-cycle admits the drawing by four straight edges of a square.",
+      "quantifiers": "The existential witness includes a finite vertex type and simple planar graph.",
+      "scope_and_credit": "All four theorem types and the conjecture are about planar graphs in the fixed article.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "List sizes are exact, and larger lists may be reduced independently to subsets of the required size.",
+      "clause": "bound",
+      "conclusion": "For the witness graph, some size-four list assignment admits no proper coloring.",
+      "definitions": "Finite sets of natural numbers represent lists of exactly 4 distinct colors.",
+      "dependencies": "Relabeling the finite union of available colors by natural numbers preserves equality and coloring constraints.",
+      "hypotheses": "All list sizes are checked separately at their corresponding vertices.",
+      "nonvacuity": "A vertex with no neighbors can be assigned any color appearing in its nonempty list.",
+      "quantifiers": "Negating choosability allows a specific obstructing list assignment to witness failure.",
+      "scope_and_credit": "The local-list bound is the one stated for Voigt’s obstruction in the source.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b04a539bcb606d719e2268207b0272fec26e20159edffca411a6e2b8be5375f2",
+  "repository": "lean4human/L4H-20270101-190745-4057-SomePlanarGraphIsNotFourChoosable",
+  "reviewer_operation": "site-review-63Q2rikpqKQ-rCjVsRp-H4gW79obAN9bL5AmmO3wCTM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second part of the sharpness sentence refers to planar graphs lacking four-choosability. The later source on page one explicitly credits Voigt’s graph and obstructing lists. The clause audit retains the planar domain, the relevant quantifier order, the coloring restrictions and the original palette or list bound.",
+  "source_digest": "15d16b2e3987e2f4e858b69c4f107fa3a19d4b77f1bd065a24870cf6029d53c7",
+  "target_id": "proposition"
+}
